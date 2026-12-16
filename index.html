@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+<style>
+  .cont{
+        justify-content: center;
+  }
+
+    .box {
+            width: 50px;
+        height: 50px;
+        background: lightblue;  /* Цвет до начала и после завершения анимации */
+        position: relative;  /* Позволяет сдвигать квадрат относительно исходного места
+               с помощью свойств left и top */
+        animation-name: myanimation;
+        animation-delay: 2s;  /* Подождать 2 секунды перед запуском */
+        animation-duration: 2s; /* Выполнить всю анимацию за 4 секунды */
+        animation-iteration-count: infinite;
+    }
+    @keyframes myanimation {  /* Описываем этапы анимации с названием myanimation */
+        0% {
+            background: aqua;
+            left: 0px;
+            top: 0px;
+                    }
+                
+                    10% {
+            background:rgb(241, 66, 8);   
+            width: 60px;
+            height: 60px;}
+                      
+            20% {
+            background:rgb(241, 0, 0);
+            width: 50px;
+            height: 50px;    
+                    }  
+            30% {
+            background:rgb(241, 72, 8);
+            width: 40px;
+            height: 40px;     
+                    } 
+                    
+                40% {
+            background:rgb(241, 79, 11);
+            width: 30px;
+            height: 30px;
+                    }
+
+                 50% {
+            background:rgb(241, 12, 12);
+            
+            width: 20px;
+            height: 20px;
+
+                    }   
+                    60% {
+            background:rgb(241, 33, 6);
+            
+            width: 10px;
+            height: 10px;        }  
+                  
+            70% {
+            background:rgb(241, 63, 10);
+            
+            width: 20px;
+            height: 20px;                   }  
+                    80% {
+            background:rgb(241, 66, 7);
+            
+            width: 30px;
+            height: 30px;         }
+                    90% {
+            background:rgb(241, 53, 4);
+            
+            width: 40px;
+            height: 40px;  
+                    } 
+                    100% {
+            background:rgb(244, 62, 7);
+            
+            width: 50px;
+            height: 50px;
+                    }   
+                    }
+
+                </style>
+                        </head>
+                        <body>
+<div class="cont">
+    <div class="box"> </div>
+</div>
+<div class="box2"></div>
+   </body>
+</html>
